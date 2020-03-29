@@ -63,8 +63,8 @@ Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas p�
 <a name="portuguese"></a> 
 <br>
 
-## COVID-19 Mapeamento Colaborativo 
-Ferramenta colaborativa para mapeamento da transmissão do vírus COVID-19 em locais públicos. <br>
+## Empiricus 
+É uma plataforma colaborativa de projetos de engenharia de fonte pública para ajudar nas causas desafiadoras do mundo.<br>
 
 <p>
     <a href="#start">English</a>
@@ -79,7 +79,9 @@ Ferramenta colaborativa para mapeamento da transmissão do vírus COVID-19 em lo
 <br>
 
 **O que é** <br>
-Aplicação de **software de código aberto** que mapeia o potencial de transmissão do COVID-19 nos trajetos de transportes públicos. <br><br>
+**Empiricus** é uma plataforma destinada à engenheiros, projetistas, programadores e cientistas em geral, onde podem colaborar para desenvolver projetos de produtos eletromecânicos, cuja documentação é **disponível** à toda comunidade científica.
+
+cuja documentação en de **software de código aberto** que mapeia o potencial de transmissão do COVID-19 nos trajetos de transportes públicos. <br><br>
 
 **Apoiadores**  <br>
 As seguintes comunidades e organizações apoiam a iniciativa: <br>
