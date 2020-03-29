@@ -1,7 +1,7 @@
 <a name="start"></a>
 <br>
 
-## COVID-19 CollaborativeTracker
+## Title 
 A collaborative tool to map COVID-19's transmission on public routes. <br>
 
 <p>
@@ -32,7 +32,7 @@ A collaborative tool to map COVID-19's transmission on public routes. <br>
 <a name="spanish"></a> 
 <br>
 
-## COVID-19 Rastreador Colaborativo
+## Título
 Herramienta de colaboración para mapear la transmisión de COVID-19 en rutas públicas. <br>
 
 <p>
